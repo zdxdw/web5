@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>个人信息登记</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            padding: 40px 0;
+        }
+
+        .box {
+            width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 35px;
+            color: #333;
+            font-size: 26px;
+            letter-spacing: 2px;
+        }
+
+        .form-item {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .form-item label {
+            width: 150px;
+            font-size: 15px;
+            color: #444;
+            font-weight: bold;
+            padding-left: 10px;
+        }
+
+        input, select, textarea {
+            flex: 1;
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #409eff;
+            box-shadow: 0 0 5px rgba(64,158,255,0.2);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .btn-box {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 12px 45px;
+            background-color: #409eff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 0 10px;
+        }
+
+        button:hover {
+            background-color: #337ecc;
+        }
+
+        .tip {
+            color: #888;
+            font-size: 12px;
+            margin-left: 150px;
+            margin-top: -10px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>个人信息登记表</h2>
+
+        <form action="#" method="post">
+            <div class="form-item">
+                <label>姓名：</label>
+                <input type="text" name="name" value="张德昕" placeholder="请输入姓名">
+            </div>
+
+            <div class="form-item">
+                <label>性别：</label>
+                <select name="gender">
+                    <option value="男" selected>男</option>
+                    <option value="女">女</option>
+                </select>
+            </div>
+
+            <div class="form-item">
+                <label>年龄：</label>
+                <input type="number" name="age" value="20">
+            </div>
+
+            <div class="form-item">
+                <label>籍贯：</label>
+                <input type="text" name="jiguan" value="山东省泰安市">
+            </div>
+
+            <div class="form-item">
+                <label>联系电话：</label>
+                <input type="text" name="phone" value="19860902692">
+            </div>
+
+            <div class="form-item">
+                <label>电子邮箱：</label>
+                <input type="email" name="email" value="3399259202@qq.com">
+            </div>
+
+            <div class="form-item">
+                <label>学历：</label>
+                <select name="xueli">
+                    <option value="本科" selected>本科</option>
+                    <option value="专科">专科</option>
+                    <option value="硕士">硕士</option>
+                </select>
+            </div>
+
+            <div class="form-item">
+                <label>健康状况：</label>
+                <input type="text" name="health" value="健康">
+            </div>
+
+            <div class="form-item">
+                <label>婚姻状况：</label>
+                <input type="text" name="marry" value="未婚">
+            </div>
+
+            <div class="form-item">
+                <label>求职意向：</label>
+                <input type="text" name="job" value="活少">
+            </div>
+
+            <div class="form-item">
+                <label>专业：</label>
+                <input type="text" name="major" value="计算机科学与技术">
+            </div>
+
+            <div class="form-item">
+                <label>毕业院校：</label>
+                <input type="text" name="school" value="烟台理工学院">
+            </div>
+
+            <div class="form-item">
+                <label>技能证书：</label>
+                <textarea name="cert">无</textarea>
+            </div>
+
+            <div class="form-item">
+                <label>特长爱好：</label>
+                <textarea name="hobby">玩游戏</textarea>
+            </div>
+
+            <div class="form-item">
+                <label>项目经历：</label>
+                <textarea name="project">无</textarea>
+            </div>
+
+            <div class="form-item">
+                <label>自我评价：</label>
+                <textarea name="self">棒</textarea>
+            </div>
+
+            <div class="btn-box">
+                <button type="submit">提交信息</button>
+                <button type="reset">重置表单</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
